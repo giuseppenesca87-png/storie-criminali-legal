@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Storie Criminali</title>
+  <desc id="desc">Monogramma SC rosso e oro</desc>
+  <rect width="512" height="512" rx="256" fill="#8f1f19"/>
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#d6a34a" stroke-width="12"/>
+  <circle cx="256" cy="256" r="190" fill="#100d0c"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="174" font-weight="700" letter-spacing="-18" fill="#f7efe3">SC</text>
+  <path d="M154 355h204" stroke="#d6a34a" stroke-width="10" stroke-linecap="round"/>
+</svg>
